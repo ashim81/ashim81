@@ -3,7 +3,6 @@
 - 👋 Hi, I’m @ashim81
 - 👀 I’m interested in learning tech and coding.
 - 📫 You can reach through Linked in linkedin.com/in/asim-sapkota-382103289
-- I am trying to learn coding
 
 
 
